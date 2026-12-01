@@ -1,18 +1,11 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=5ad1d8&center=true&vCenter=true&width=698&height=50&lines=RELYBAL+HUB;One+Name.+Every+Project.+Infinite+Possibilities.;Practical+Software+%26+Open+Source+Tools;Privacy-First+%7C+Zero+Surveillance" alt="Typing headline" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RELYBAL-HUB&theme=github_dark" alt="RELYBAL live stats" width="100%" />
-</p>
-
-<p align="center">
   <img src="https://avatars.githubusercontent.com/u/354826431?v=4" width="120" alt="RELYBAL HUB logo" />
 </p>
 
 <p align="center">
   <a href="https://relybal.com"><img src="https://img.shields.io/badge/Web-relybal.com-0EA5E9?style=for-the-badge&logo=globe&logoColor=white" alt="Website: relybal.com" /></a>
-  <a href="https://github.com/RELYBAL-HUB"><img src="https://img.shields.io/badge/GitHub-RELYBAL--HUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: RELYBAL HUB" /></a>`n  <a href="https://www.linkedin.com/company/relybal"><img src="https://img.shields.io/badge/LinkedIn-RELYBAL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: RELYBAL" /></a>
+  <a href="https://github.com/RELYBAL-HUB"><img src="https://img.shields.io/badge/GitHub-RELYBAL--HUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: RELYBAL HUB" /></a>
+  <a href="https://www.linkedin.com/company/relybal"><img src="https://img.shields.io/badge/LinkedIn-RELYBAL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: RELYBAL" /></a>
   <a href="mailto:hello@relybal.com"><img src="https://img.shields.io/badge/Email-hello@relybal.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: hello@relybal.com" /></a>
 </p>
 
@@ -168,6 +161,7 @@
     <a href="mailto:os@relybal.com"><img src="https://img.shields.io/badge/Contribute-os@relybal.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Contribute: os@relybal.com" /></a>
   </p>
 </details>
+
 <details open>
   <summary><code>Contact</code></summary>
   <p align="center">
