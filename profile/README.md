@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://relybal.com"><img src="https://img.shields.io/badge/Web-relybal.com-0EA5E9?style=for-the-badge&logo=globe&logoColor=white" alt="Website: relybal.com" /></a>
   <a href="https://github.com/RELYBAL-HUB"><img src="https://img.shields.io/badge/GitHub-RELYBAL--HUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: RELYBAL HUB" /></a>
-  <a href="mailto:saami@relybal.com"><img src="https://img.shields.io/badge/Email-saami@relybal.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: saami@relybal.com" /></a>
+  <a href="mailto:hello@relybal.com"><img src="https://img.shields.io/badge/Email-hello@relybal.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: hello@relybal.com" /></a>
 </p>
 
 <details open>
@@ -108,7 +108,7 @@
         <code>Available · Development</code><br />
         Complete websites and web platforms — designed, built, tested, and deployed end to end.<br />
         <code>Core: Astro, Next.js, Tailwind CSS, TypeScript, Firebase</code><br />
-        <a href="mailto:saami@relybal.com"><img src="https://img.shields.io/badge/Request%20this%20service-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Request Full-Stack Web Development" /></a>
+        <a href="mailto:hello@relybal.com"><img src="https://img.shields.io/badge/Request%20this%20service-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Request Full-Stack Web Development" /></a>
       </td>
     </tr>
     <tr>
@@ -117,7 +117,7 @@
         <code>Available · Development</code><br />
         Native iOS and Android apps, plus cross-platform Flutter solutions — published under your developer accounts.<br />
         <code>Core: Flutter, Kotlin, React, Firebase</code><br />
-        <a href="mailto:saami@relybal.com"><img src="https://img.shields.io/badge/Request%20this%20service-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Request App Development" /></a>
+        <a href="mailto:hello@relybal.com"><img src="https://img.shields.io/badge/Request%20this%20service-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Request App Development" /></a>
       </td>
     </tr>
     <tr>
@@ -126,7 +126,7 @@
         <code>Available · Development</code><br />
         High-performance Windows desktop applications, background services, and native desktop utilities.<br />
         <code>Core: Tauri, Rust, React, SQLite, Firebase</code><br />
-        <a href="mailto:saami@relybal.com"><img src="https://img.shields.io/badge/Request%20this%20service-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Request Custom Software" /></a>
+        <a href="mailto:hello@relybal.com"><img src="https://img.shields.io/badge/Request%20this%20service-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Request Custom Software" /></a>
       </td>
     </tr>
     <tr>
@@ -135,7 +135,7 @@
         <code>Available · Consulting</code><br />
         Plain-spoken technical guidance — architecture decisions, stack selection, and build-vs-buy reviews.<br />
         <code>Core: TypeScript, React, Astro, Docker</code><br />
-        <a href="mailto:saami@relybal.com"><img src="https://img.shields.io/badge/Request%20this%20service-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Request Consulting" /></a>
+        <a href="mailto:hello@relybal.com"><img src="https://img.shields.io/badge/Request%20this%20service-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Request Consulting" /></a>
       </td>
     </tr>
   </table>
