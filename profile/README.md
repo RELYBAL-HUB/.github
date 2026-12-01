@@ -176,7 +176,8 @@
   <summary><code>Contact</code></summary>
   <p align="center">
     <a href="https://relybal.com"><img src="https://img.shields.io/badge/Web-relybal.com-0EA5E9?style=for-the-badge&logo=globe&logoColor=white" alt="Website" /></a>
-    <a href="https://github.com/RELYBAL-HUB"><img src="https://img.shields.io/badge/GitHub-RELYBAL--HUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>`n    <a href="https://www.linkedin.com/company/relybal"><img src="https://img.shields.io/badge/LinkedIn-RELYBAL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://github.com/RELYBAL-HUB"><img src="https://img.shields.io/badge/GitHub-RELYBAL--HUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://www.linkedin.com/company/relybal"><img src="https://img.shields.io/badge/LinkedIn-RELYBAL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:hello@relybal.com"><img src="https://img.shields.io/badge/Email-hello@relybal.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: hello@relybal.com" /></a>
   </p>
   <p align="center">
