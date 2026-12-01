@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=5ad1d8&fontSize=40&height=70&width=900&text=RELYBAL+HUB&font=JetBrains+Mono" alt="RELYBAL HUB" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=1200&color=5ad1d8&center=true&vCenter=true&width=900&height=40&lines=One+Name.+Every+Project.+Infinite+Possibilities.;Practical+Software+%26+Open+Source+Tools;Privacy-First+%7C+Zero+Surveillance" alt="Typing headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=5ad1d8&center=true&vCenter=true&width=698&height=50&lines=RELYBAL+HUB;One+Name.+Every+Project.+Infinite+Possibilities.;Practical+Software+%26+Open+Source+Tools;Privacy-First+%7C+Zero+Surveillance" alt="Typing headline" />
 </p>
 
 <p align="center">
