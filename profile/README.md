@@ -142,6 +142,25 @@
 </details>
 
 <details open>
+  <summary><code>Support us</code></summary>
+  <p align="center">
+    <code>If you appreciate our open-source tools, digital products, or software engineering,</code><br />
+    <code>there are practical ways to back our work.</code>
+  </p>
+  <p align="center">
+    <code>You can contribute code or documentation on GitHub, report issues,</code><br />
+    <code>share our projects, or reach out to sponsor development and enterprise maintenance.</code>
+  </p>
+  <p align="center">
+    <code>For sponsorship, partnership, or general support questions,</code><br />
+    <code>contact our team directly at support@relybal.com</code>
+  </p>
+  <p align="center">
+    <a href="mailto:support@relybal.com"><img src="https://img.shields.io/badge/Support-support@relybal.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Support: support@relybal.com" /></a>
+    <a href="mailto:os@relybal.com"><img src="https://img.shields.io/badge/Contribute-os@relybal.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Contribute: os@relybal.com" /></a>
+  </p>
+</details>
+<details open>
   <summary><code>Contact</code></summary>
   <p align="center">
     <a href="https://relybal.com"><img src="https://img.shields.io/badge/Web-relybal.com-0EA5E9?style=for-the-badge&logo=globe&logoColor=white" alt="Website" /></a>
