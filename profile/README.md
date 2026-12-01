@@ -146,11 +146,24 @@
   <p align="center">
     <a href="https://relybal.com"><img src="https://img.shields.io/badge/Web-relybal.com-0EA5E9?style=for-the-badge&logo=globe&logoColor=white" alt="Website" /></a>
     <a href="https://github.com/RELYBAL-HUB"><img src="https://img.shields.io/badge/GitHub-RELYBAL--HUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="mailto:saami@relybal.com"><img src="https://img.shields.io/badge/Email-saami@relybal.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: saami@relybal.com" /></a>
+    <a href="mailto:hello@relybal.com"><img src="https://img.shields.io/badge/Email-hello@relybal.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: hello@relybal.com" /></a>
   </p>
   <p align="center">
     <code>Practical software, published honestly.</code><br />
-    <code>RELYBAL operates privacy-first: zero marketing trackers, zero ad network pixels.</code>
+    <code>RELYBAL operates privacy-first: zero marketing trackers, zero ad network pixels.</code><br />
+    <code>Support: support@relybal.com</code>
+  </p>
+</details>
+
+<details open>
+  <summary><code>Contribute / Join our team</code></summary>
+  <p align="center">
+    <code>Want to contribute to RELYBAL open source or join our team?</code><br />
+    <code>Reach out at os@relybal.com</code>
+  </p>
+  <p align="center">
+    <a href="mailto:os@relybal.com"><img src="https://img.shields.io/badge/Open%20Source-os@relybal.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Open source: os@relybal.com" /></a>
+    <a href="https://github.com/RELYBAL-HUB"><img src="https://img.shields.io/badge/Contribute-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Contribute on GitHub" /></a>
   </p>
 </details>
 
