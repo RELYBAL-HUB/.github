@@ -37,6 +37,13 @@
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/RELYBAL-HUB/.github/main/profile/assets/contributors-mobile.svg" />
+    <img src="https://raw.githubusercontent.com/RELYBAL-HUB/.github/main/profile/assets/contributors.svg" width="100%" alt="Contributor leaderboard for RELYBAL HUB" />
+  </picture>
+</p>
+
 <details open>
   <summary><code>About RELYBAL</code></summary>
   <p align="center">
