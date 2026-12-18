@@ -8,6 +8,8 @@ if (!TOKEN) {
 }
 
 const ORG = process.env.ORG_LOGIN || 'RELYBAL-HUB';
+const DISPLAY_NAME = process.env.ORG_DISPLAY_NAME || 'RELYBAL';
+const PROMPT_NAME = 'relybal';
 const TAGLINE = process.env.ORG_TAGLINE || 'One Name. Every Project. Infinite Possibilities.';
 const ACCENT = process.env.ORG_ACCENT || '#5ad1d8';
 const ROOT = process.cwd();
@@ -17,7 +19,7 @@ mkdirSync(ASSETS, { recursive: true });
 const headers = {
   Authorization: `Bearer ${TOKEN}`,
   'Content-Type': 'application/json',
-  'User-Agent': `${ORG.toLowerCase()}-profile-telemetry`,
+  'User-Agent': `${PROMPT_NAME}-profile-telemetry`,
   Accept: 'application/vnd.github+json',
 };
 
@@ -262,10 +264,10 @@ function terminalBar(w, title, meta = '') {
 function bannerSvg(mobile) {
   const signal = `${totalRepos} repos · ${stars} stars · ${members} members · ${contributors} contributors`;
   if (mobile) {
-    return svg(440, 280, `Live telemetry banner for ${org.name}`, `  ${terminalBar(440, `${org.login.toLowerCase()}@github`)}
+    return svg(440, 280, `Live telemetry banner for ${DISPLAY_NAME}`, `  ${terminalBar(440, `${PROMPT_NAME}@github`)}
   <g font-family="${MONO}">
     <text x="20" y="76" fill="${C.accent}" font-size="13">$ whoami</text>
-    <text x="20" y="100" fill="${C.text}" font-size="18" font-weight="500">${esc(org.name)}</text>
+    <text x="20" y="100" fill="${C.text}" font-size="18" font-weight="500">${esc(DISPLAY_NAME)}</text>
     <text x="20" y="128" fill="${C.accent}" font-size="13">$ mission</text>
     <text x="20" y="148" fill="${C.text2}" font-size="12">${esc(TAGLINE)}</text>
     <text x="20" y="178" fill="${C.accent}" font-size="13">$ signal</text>
@@ -275,17 +277,17 @@ function bannerSvg(mobile) {
     <text x="20" y="262" fill="${C.text3}" font-size="11">${esc(`${total30} commits · last 30 days`)}</text>
   </g>`);
   }
-  return svg(960, 220, `Live telemetry banner for ${org.name}`, `  <g stroke="${C.grid}" stroke-width="1">
+  return svg(960, 220, `Live telemetry banner for ${DISPLAY_NAME}`, `  <g stroke="${C.grid}" stroke-width="1">
     ${Array.from({ length: 16 }, (_, i) => `<line x1="${i * 60 + 28}" y1="45" x2="${i * 60 + 28}" y2="176"/>`).join('\n    ')}
     ${Array.from({ length: 4 }, (_, i) => `<line x1="28" y1="${i * 43 + 46}" x2="932" y2="${i * 43 + 46}"/>`).join('\n    ')}
   </g>
   <rect x="-320" y="45" width="240" height="131" fill="rgba(90,209,216,0.05)">
     <animateTransform attributeName="transform" type="translate" from="0 0" to="1280 0" dur="9s" repeatCount="indefinite"/>
   </rect>
-  ${terminalBar(960, `${org.login.toLowerCase()}@github: ~/profile`)}
+  ${terminalBar(960, `${PROMPT_NAME}@github: ~/profile`)}
   <g font-family="${MONO}">
     <text x="30" y="92" fill="${C.accent}" font-size="16">$ whoami</text>
-    <text x="150" y="94" fill="${C.text}" font-size="28" font-weight="500">${esc(org.name)}</text>
+    <text x="150" y="94" fill="${C.text}" font-size="28" font-weight="500">${esc(DISPLAY_NAME)}</text>
     <line x1="150" y1="100" x2="430" y2="100" stroke="${C.accent}" stroke-width="1" opacity="0.35"/>
     <text x="30" y="130" fill="${C.accent}" font-size="16">$ mission</text>
     <text x="150" y="130" fill="${C.text2}" font-size="16">${esc(TAGLINE)}</text>
@@ -325,7 +327,7 @@ function statsSvg(mobile) {
       <text x="${x}" y="${y + 40}" fill="${C.text3}" font-size="11">${esc(sub)}</text>
     </g>`;
     });
-    return svg(440, 780, `Live organization statistics for ${org.name}`, `  ${terminalBar(440, '~/stats')}
+    return svg(440, 780, `Live organization statistics for ${DISPLAY_NAME}`, `  ${terminalBar(440, '~/stats')}
   <line x1="220" y1="46" x2="220" y2="780" stroke="${C.grid}"/>
 ${[150, 254, 358, 462, 566, 670].map((y) => `  <line x1="20" y1="${y}" x2="420" y2="${y}" stroke="${C.grid}"/>`).join('\n')}
 ${cells.join('\n')}`);
@@ -340,7 +342,7 @@ ${cells.join('\n')}`);
       <text x="${x}" y="${y + 44}" fill="${C.text3}" font-size="10">${esc(sub)}</text>
     </g>`;
   });
-  return svg(920, 480, `Live organization statistics for ${org.name}`, `  ${terminalBar(920, '~/stats --live', `refreshed ${stamp}`)}
+  return svg(920, 480, `Live organization statistics for ${DISPLAY_NAME}`, `  ${terminalBar(920, '~/stats --live', `refreshed ${stamp}`)}
 ${[230, 460, 690].map((x) => `  <line x1="${x}" y1="46" x2="${x}" y2="480" stroke="${C.grid}"/>`).join('\n')}
 ${[165, 270, 375].map((y) => `  <line x1="20" y1="${y}" x2="900" y2="${y}" stroke="${C.grid}"/>`).join('\n')}
 ${cells.join('\n')}`);
@@ -383,7 +385,7 @@ function activitySvg(mobile) {
     const date = new Date(`${key}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: '2-digit', timeZone: 'UTC' });
     return `<text x="${(x0 + index * slot + slot / 2).toFixed(1)}" y="${yB + 20}" text-anchor="middle" fill="${C.text3}" font-family="${MONO}" font-size="${mobile ? 9 : 10}">${esc(date)}</text>`;
   }).join('\n    ');
-  return svg(w, h, `Live 30-day commit activity for ${org.name}`, `  ${terminalBar(w, '~/activity --commits', mobile ? '' : `${total30} commits · last 30 days`)}
+  return svg(w, h, `Live 30-day commit activity for ${DISPLAY_NAME}`, `  ${terminalBar(w, '~/activity --commits', mobile ? '' : `${total30} commits · last 30 days`)}
   ${gridLines.join('\n  ')}
   ${bars}
   ${xLabels}
@@ -396,7 +398,7 @@ function langsSvg(mobile) {
     ? languages
     : [{ name: 'No public language data', size: 1, color: C.text3 }];
   if (mobile) {
-    return svg(440, 300, `Top languages for ${org.name}`, `  ${terminalBar(440, '~/languages')}
+    return svg(440, 300, `Top languages for ${DISPLAY_NAME}`, `  ${terminalBar(440, '~/languages')}
   ${rows.map((lang, index) => {
     const y = 84 + index * 42;
     const pct = Math.round((lang.size / languageTotal) * 100);
@@ -409,7 +411,7 @@ function langsSvg(mobile) {
   </g>`;
   }).join('\n  ')}`);
   }
-  return svg(920, 240, `Top languages for ${org.name}`, `  ${terminalBar(920, '~/languages --by-size', `${languages.length} languages`)}
+  return svg(920, 240, `Top languages for ${DISPLAY_NAME}`, `  ${terminalBar(920, '~/languages --by-size', `${languages.length} languages`)}
   ${rows.map((lang, index) => {
     const y = 82 + index * 34;
     const pct = Math.round((lang.size / languageTotal) * 100);
@@ -460,7 +462,7 @@ function contributorsSvg(mobile) {
     </g>`;
     }).join('\n  ')
     : `<text x="${w / 2}" y="110" text-anchor="middle" fill="${C.text3}" font-family="${MONO}" font-size="12">No public commits yet</text>`;
-  return svg(w, h, `Contributor leaderboard for ${org.name}`, `  ${terminalBar(w, '~/contributors --leaderboard', `${contributors} contributors`)}
+  return svg(w, h, `Contributor leaderboard for ${DISPLAY_NAME}`, `  ${terminalBar(w, '~/contributors --leaderboard', `${contributors} contributors`)}
   ${body}`);
 }
 
@@ -497,7 +499,7 @@ function reposSvg(mobile) {
     </g>`;
     }).join('\n  ')
     : `<text x="${w / 2}" y="110" text-anchor="middle" fill="${C.text3}" font-family="${MONO}" font-size="12">No public repositories yet</text>`;
-  return svg(w, h, `Repository leaderboard for ${org.name}`, `  ${terminalBar(w, '~/repositories --leaderboard', `${repoCount} repos`)}
+  return svg(w, h, `Repository leaderboard for ${DISPLAY_NAME}`, `  ${terminalBar(w, '~/repositories --leaderboard', `${repoCount} repos`)}
   ${body}`);
 }
 
