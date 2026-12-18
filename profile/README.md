@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img src="https://avatars.githubusercontent.com/u/354826431?v=4" width="120" alt="RELYBAL logo" />
 </p>
 
@@ -76,8 +76,8 @@
   <table width="100%" align="center">
     <tr>
       <td align="center">
-        <strong>RelyClass™ v1.0.0</strong><br />
-        <code>Published · Education and Productivity · Free</code><br />
+        <strong>RelyClassâ„¢ v1.0.0</strong><br />
+        <code>Published Â· Education and Productivity Â· Free</code><br />
         Connected academic engagement, 30-second anonymised ClassPulse feedback,<br />
         Doubt Desk Q&amp;A, and private classroom management.<br />
         <a href="https://relybal.com/products/relyclass/"><img src="https://img.shields.io/badge/Product%20Page-relybal.com-0EA5E9?style=flat-square&logo=globe&logoColor=white" alt="RelyClass Product Page" /></a>
@@ -87,14 +87,14 @@
     </tr>
     <tr>
       <td align="center">
-        <strong>DoListo™ v1.1 (Build 2)</strong><br />
-        <code>Published · Android &amp; Wear OS · Free · Signed APK (17.97 MB)</code><br />
+        <strong>DoListoâ„¢ v1.1 (Build 2)</strong><br />
+        <code>Published Â· Android &amp; Wear OS Â· Free Â· Signed APK (17.97 MB)</code><br />
         Offline-first minimalist task space with pinned status-bar countdown timers,<br />
         scheduled alerts, resizable home widgets, and JSON backup exports.<br />
-        <a href="https://relybal.com/products/dolisto/"><img src="https://img.shields.io/badge/Product%20%26%20Verify-relybal.com-0EA5E9?style=flat-square&logo=globe&logoColor=white" alt="DoListo Product Page" /></a>
+        <a href="https://relybal.com/products/dolisto/"><img src="https://img.shields.io/badge/Product%20Page-relybal.com-0EA5E9?style=flat-square&logo=globe&logoColor=white" alt="DoListo Product Page" /></a>
         <a href="https://relybal.com/downloads/dolisto-v1.1.apk"><img src="https://img.shields.io/badge/Download-Signed%20APK-1ECB6F?style=flat-square&logo=android&logoColor=white" alt="Download DoListo APK" /></a>
         <a href="https://relybal.com/products/dolisto/privacy/"><img src="https://img.shields.io/badge/Privacy-Policy-475569?style=flat-square" alt="DoListo Privacy Policy" /></a>
-        <a href="https://github.com/RELYBAL-HUB/DoListo"><img src="https://img.shields.io/badge/Release%20Docs-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="DoListo Release Docs" /></a>
+        <a href="https://github.com/RELYBAL-HUB/DoListo"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white" alt="DoListo Release Docs" /></a>
       </td>
     </tr>
   </table>
@@ -113,8 +113,8 @@
     <tr>
       <td align="center">
         <strong>Cards</strong><br />
-        <code>In Dev · Digital Tools · Open Source</code><br />
-        An open-source digital card utility — interactive card experiences<br />
+        <code>In Dev Â· Digital Tools Â· Open Source</code><br />
+        An open-source digital card utility â€” interactive card experiences<br />
         and digital networking, currently in development.<br />
         <a href="https://relybal.com/open-source/cards/"><img src="https://img.shields.io/badge/Overview-relybal.com-0EA5E9?style=flat-square&logo=globe&logoColor=white" alt="Open Cards overview" /></a>
       </td>
@@ -122,7 +122,7 @@
     <tr>
       <td align="center">
         <strong>RelyMind</strong><br />
-        <code>In Dev · Behavioral Research · Open Source</code><br />
+        <code>In Dev Â· Behavioral Research Â· Open Source</code><br />
         Consent-first cognitive experimentation platform with zero-knowledge privacy.<br />
         <a href="https://relybal.com/open-source/relymind/"><img src="https://img.shields.io/badge/Overview-relybal.com-0EA5E9?style=flat-square&logo=globe&logoColor=white" alt="Open RelyMind overview" /></a>
         <a href="https://relybal.com/articles/relymind/"><img src="https://img.shields.io/badge/Blueprint-Article-475569?style=flat-square" alt="Read RelyMind blueprint" /></a>
@@ -131,7 +131,7 @@
     <tr>
       <td align="center">
         <strong>RelyCode</strong><br />
-        <code>Open Source · Published by RELYBAL</code><br />
+        <code>Open Source Â· Published by RELYBAL</code><br />
         Public open-source software repository maintained by RELYBAL.<br />
         <a href="https://github.com/RELYBAL-HUB/RelyCode"><img src="https://img.shields.io/badge/Repository-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Open RelyCode" /></a>
       </td>
@@ -153,23 +153,23 @@
     <tr>
       <td align="center">
         <strong>Full-Stack Web Development</strong><br />
-        <code>Available · Development</code><br />
-        Complete websites and web platforms — designed, built, tested, and deployed end to end.<br />
+        <code>Available Â· Development</code><br />
+        Complete websites and web platforms â€” designed, built, tested, and deployed end to end.<br />
         <a href="https://relybal.com/services/?service=full-stack-web-development#request"><img src="https://img.shields.io/badge/Request%20this%20service-relybal.com-0EA5E9?style=flat-square" alt="Request Full-Stack Web Development" /></a>
       </td>
     </tr>
     <tr>
       <td align="center">
         <strong>App Development</strong><br />
-        <code>Available · Development</code><br />
-        Native iOS and Android apps, plus cross-platform Flutter solutions — published under your developer accounts.<br />
+        <code>Available Â· Development</code><br />
+        Native iOS and Android apps, plus cross-platform Flutter solutions â€” published under your developer accounts.<br />
         <a href="https://relybal.com/services/?service=app-development#request"><img src="https://img.shields.io/badge/Request%20this%20service-relybal.com-0EA5E9?style=flat-square" alt="Request App Development" /></a>
       </td>
     </tr>
     <tr>
       <td align="center">
         <strong>Custom Software for Windows</strong><br />
-        <code>Available · Development</code><br />
+        <code>Available Â· Development</code><br />
         High-performance Windows desktop applications, background services, and native desktop utilities.<br />
         <a href="https://relybal.com/services/?service=custom-software-windows#request"><img src="https://img.shields.io/badge/Request%20this%20service-relybal.com-0EA5E9?style=flat-square" alt="Request Custom Software" /></a>
       </td>
@@ -177,8 +177,8 @@
     <tr>
       <td align="center">
         <strong>Software Consulting / Architecture</strong><br />
-        <code>Available · Consulting</code><br />
-        Plain-spoken technical guidance — architecture decisions, stack selection, and build-vs-buy reviews.<br />
+        <code>Available Â· Consulting</code><br />
+        Plain-spoken technical guidance â€” architecture decisions, stack selection, and build-vs-buy reviews.<br />
         <a href="https://relybal.com/services/?service=software-consulting-architecture#request"><img src="https://img.shields.io/badge/Request%20this%20service-relybal.com-0EA5E9?style=flat-square" alt="Request Consulting" /></a>
       </td>
     </tr>
@@ -195,8 +195,8 @@
   </p>
   <p align="center">
     <code>Practical software, published honestly.</code><br />
-    <code>Support: support@relybal.com · Open Source: os@relybal.com</code>
+    <code>Support: support@relybal.com Â· Open Source: os@relybal.com</code>
   </p>
 </details>
 
-<p align="center"><sub>&copy; 2026 RELYBAL. All rights reserved. RelyClass™ and DoListo™ are products of RELYBAL. — One Name. Every Project. Infinite Possibilities.</sub></p>
+<p align="center"><sub>&copy; 2026 RELYBAL. All rights reserved. RelyClassâ„¢ and DoListoâ„¢ are products of RELYBAL. â€” One Name. Every Project. Infinite Possibilities.</sub></p>
