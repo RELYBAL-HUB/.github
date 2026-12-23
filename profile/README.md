@@ -7,6 +7,7 @@
   <a href="https://github.com/RELYBAL-HUB"><img src="https://img.shields.io/badge/GitHub-RELYBAL-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: RELYBAL" /></a>
   <a href="https://www.linkedin.com/in/relybal"><img src="https://img.shields.io/badge/LinkedIn-RELYBAL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: RELYBAL" /></a>
   <a href="mailto:hello@relybal.com"><img src="https://img.shields.io/badge/Email-hello@relybal.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: hello@relybal.com" /></a>
+  <a href="https://buymeacoffee.com/relybal"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-relybal-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Support RELYBAL on Buy Me a Coffee" /></a>
 </p>
 
 <p align="center">
@@ -192,6 +193,7 @@
     <a href="https://relybal.com/privacy/"><img src="https://img.shields.io/badge/Privacy-relybal.com%2Fprivacy-475569?style=for-the-badge" alt="Privacy Policy" /></a>
     <a href="https://www.linkedin.com/in/relybal"><img src="https://img.shields.io/badge/LinkedIn-RELYBAL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:hello@relybal.com"><img src="https://img.shields.io/badge/Email-hello@relybal.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: hello@relybal.com" /></a>
+    <a href="https://buymeacoffee.com/relybal"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-relybal-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee: relybal" /></a>
   </p>
   <p align="center">
     <code>Practical software, published honestly.</code><br />
